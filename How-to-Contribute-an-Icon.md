@@ -6,6 +6,7 @@
 4. Make the biggest border (width or height) of the icon of 36px long
 5. Center the icon in the 72x72 rect
 6. Export the svg file to `svg-icons` folder in the repo root
+7. Run `./svg2png.sh` script for generating the final png file
 
 You can look at the `svg-icons` folder for more examples.
 
