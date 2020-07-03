@@ -1,3 +1,8 @@
+# Check Available Fonts
+
+When grub screen appears, you can press the `c` key and then type `lsfonts` to get a list
+of the font names that have been loaded.
+
 # Check Available Resolutions
 
 When grub screen appears, you can press the `c` key and then type `vbeinfo` or `videoinfo` to
